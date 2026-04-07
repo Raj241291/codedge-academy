@@ -1,0 +1,1020 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Codedge Infotech – Enterprise AI Infrastructure</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="description" content="Codedge Infotech builds production-ready AI infrastructure, ModelOps, and enterprise automation systems. Trusted by 50+ enterprises globally.">
+<meta name="keywords" content="AI infrastructure, ModelOps, enterprise AI, machine learning, automation, data fabric, sovereign AI">
+<meta name="author" content="Codedge Infotech Pvt Ltd">
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+<!-- AOS Animation -->
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #0A0A0A;
+    color: #FFFFFF;
+    line-height: 1.5;
+    overflow-x: hidden;
+}
+
+/* ============================================ */
+/* BRAND COLORS (Unified with CodEdge Academy) */
+/* ============================================ */
+:root {
+    --brand-blue: #3E4095;
+    --brand-blue-light: #5254B0;
+    --brand-blue-dark: #2B2D6B;
+    --brand-orange: #FC6B08;
+    --brand-orange-light: #FD8C3A;
+    --text-dark: #1A1A1A;
+    --text-gray: #B0B0B0;
+    --text-light: #D1D1E8;
+    --card-bg: #111111;
+    --card-bg-hover: #1A1A1A;
+    --border: #222222;
+    --border-light: #333333;
+    --shadow-sm: 0 4px 12px rgba(0,0,0,0.3);
+    --shadow-md: 0 8px 24px rgba(0,0,0,0.4);
+    --shadow-lg: 0 16px 32px rgba(0,0,0,0.5);
+}
+
+.container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+/* Typography */
+h1 {
+    font-size: 72px;
+    font-weight: 800;
+    line-height: 1.1;
+    margin-bottom: 24px;
+}
+
+h2 {
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+h3 {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+
+h4 {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 16px;
+    letter-spacing: 0.5px;
+}
+
+/* Gradient Text */
+.gradient-text {
+    background: linear-gradient(135deg, #FFFFFF 0%, var(--brand-blue-light) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.gradient-orange {
+    background: linear-gradient(135deg, var(--brand-orange) 0%, var(--brand-orange-light) 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+/* Buttons */
+.btn-primary {
+    display: inline-block;
+    background: var(--brand-orange);
+    color: #1A1A1A;
+    font-weight: 700;
+    padding: 16px 36px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    letter-spacing: 0.5px;
+}
+
+.btn-primary:hover {
+    background: var(--brand-orange-light);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+}
+
+.btn-secondary {
+    display: inline-block;
+    background: transparent;
+    color: white;
+    font-weight: 600;
+    padding: 16px 36px;
+    border-radius: 8px;
+    text-decoration: none;
+    border: 2px solid var(--brand-blue);
+    transition: all 0.3s ease;
+}
+
+.btn-secondary:hover {
+    background: var(--brand-blue);
+    transform: translateY(-2px);
+}
+
+.btn-outline {
+    display: inline-block;
+    background: transparent;
+    color: var(--text-gray);
+    font-weight: 500;
+    padding: 12px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    border: 1px solid var(--border-light);
+    transition: all 0.3s ease;
+}
+
+.btn-outline:hover {
+    border-color: var(--brand-orange);
+    color: var(--brand-orange);
+}
+
+/* Header Navigation */
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: rgba(10, 10, 10, 0.95);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border);
+    z-index: 1000;
+    padding: 16px 0;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 800;
+    text-decoration: none;
+    color: white;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: var(--brand-orange);
+}
+
+.logo small {
+    font-size: 10px;
+    font-weight: 400;
+    color: var(--text-gray);
+    display: block;
+    letter-spacing: 0;
+}
+
+.nav-links {
+    display: flex;
+    gap: 32px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--text-gray);
+    font-weight: 500;
+    transition: color 0.3s;
+    font-size: 14px;
+    letter-spacing: 0.3px;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--brand-orange);
+}
+
+/* Sections */
+.section {
+    padding: 120px 0;
+}
+
+.section-dark {
+    background: #050505;
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 80px;
+}
+
+.section-header h2 {
+    margin-bottom: 20px;
+}
+
+.section-header p {
+    font-size: 18px;
+    color: var(--text-gray);
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* Hero Section */
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+    padding: 160px 0 100px;
+    background: radial-gradient(circle at 20% 30%, #1A1A3A 0%, #0A0A0A 100%);
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" opacity="0.05"><path fill="none" stroke="%233E4095" stroke-width="2" d="M0,0 L1000,1000 M200,0 L1000,800 M400,0 L1000,600 M600,0 L1000,400 M800,0 L1000,200 M0,200 L800,1000 M0,400 L600,1000 M0,600 L400,1000 M0,800 L200,1000"/></svg>');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    pointer-events: none;
+}
+
+.hero-badge {
+    display: inline-block;
+    background: rgba(62, 64, 149, 0.2);
+    color: var(--brand-blue-light);
+    padding: 8px 20px;
+    border-radius: 50px;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 32px;
+    border: 1px solid rgba(62, 64, 149, 0.3);
+    backdrop-filter: blur(5px);
+}
+
+.hero-stats {
+    display: flex;
+    gap: 48px;
+    margin-top: 60px;
+    flex-wrap: wrap;
+}
+
+.hero-stat .number {
+    font-size: 32px;
+    font-weight: 800;
+    color: var(--brand-orange);
+}
+
+.hero-stat .label {
+    font-size: 13px;
+    color: var(--text-gray);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Trust Bar */
+.trust-bar {
+    background: rgba(0,0,0,0.5);
+    backdrop-filter: blur(10px);
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+    padding: 20px 0;
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+.trust-track {
+    display: inline-block;
+    animation: scroll 30s linear infinite;
+}
+
+.trust-track span {
+    display: inline-block;
+    margin: 0 40px;
+    color: var(--text-gray);
+    font-weight: 500;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+@keyframes scroll {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+}
+
+/* Grids */
+.grid-2 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 48px;
+}
+
+.grid-3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+}
+
+.grid-4 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+/* Cards */
+.card {
+    background: var(--card-bg);
+    border-radius: 24px;
+    padding: 32px;
+    border: 1px solid var(--border);
+    transition: all 0.4s ease;
+}
+
+.card:hover {
+    border-color: var(--brand-blue);
+    transform: translateY(-6px);
+    background: var(--card-bg-hover);
+    box-shadow: var(--shadow-lg);
+}
+
+.card-icon {
+    font-size: 48px;
+    margin-bottom: 24px;
+}
+
+.card-category {
+    font-size: 11px;
+    color: var(--brand-orange);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    margin-bottom: 16px;
+    display: inline-block;
+}
+
+/* Metrics Row */
+.metrics-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap;
+    text-align: center;
+}
+
+.metric {
+    flex: 1;
+    min-width: 150px;
+    padding: 20px;
+    border-right: 1px solid var(--border);
+}
+
+.metric:last-child {
+    border-right: none;
+}
+
+.metric-number {
+    font-size: 56px;
+    font-weight: 800;
+    color: var(--brand-orange);
+    line-height: 1;
+}
+
+.metric-label {
+    font-size: 14px;
+    color: var(--text-gray);
+    margin-top: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Ecosystem Map */
+.ecosystem-map {
+    background: linear-gradient(135deg, var(--card-bg) 0%, #0F0F1A 100%);
+    border-radius: 32px;
+    padding: 48px;
+    border: 1px solid var(--brand-blue);
+}
+
+.map-layer {
+    margin-bottom: 32px;
+    padding: 24px;
+    border-bottom: 1px dashed var(--border);
+}
+
+.map-layer:last-child {
+    border-bottom: none;
+}
+
+.layer-title {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--brand-orange);
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
+
+.layer-products {
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+.layer-product {
+    background: rgba(62, 64, 149, 0.2);
+    padding: 8px 20px;
+    border-radius: 40px;
+    font-size: 14px;
+    font-weight: 500;
+    border: 1px solid rgba(62, 64, 149, 0.3);
+}
+
+/* Case Study */
+.case-study {
+    background: linear-gradient(135deg, var(--brand-blue-dark) 0%, #0A0A0A 100%);
+    border-radius: 32px;
+    padding: 48px;
+    border: 1px solid var(--brand-blue);
+}
+
+.case-metrics {
+    display: flex;
+    gap: 40px;
+    margin: 32px 0;
+    flex-wrap: wrap;
+}
+
+.case-metric .number {
+    font-size: 36px;
+    font-weight: 800;
+    color: var(--brand-orange);
+}
+
+/* Testimonial */
+.testimonial-card {
+    background: var(--card-bg);
+    border-radius: 24px;
+    padding: 40px;
+    border: 1px solid var(--border);
+}
+
+.testimonial-text {
+    font-size: 18px;
+    line-height: 1.6;
+    color: var(--text-gray);
+    margin-bottom: 32px;
+    font-style: italic;
+}
+
+.testimonial-author {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.author-avatar {
+    width: 56px;
+    height: 56px;
+    background: var(--brand-blue);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 20px;
+}
+
+/* Partners Grid */
+.partners-grid {
+    display: flex;
+    justify-content: center;
+    gap: 48px;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.partner-logo {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--text-gray);
+    opacity: 0.6;
+    transition: opacity 0.3s;
+    letter-spacing: 1px;
+}
+
+.partner-logo:hover {
+    opacity: 1;
+    color: var(--brand-orange);
+}
+
+/* Global Footprint */
+.global-map {
+    background: var(--card-bg);
+    border-radius: 24px;
+    padding: 48px;
+    text-align: center;
+    border: 1px solid var(--border);
+}
+
+.map-placeholder {
+    background: linear-gradient(135deg, #1A1A2A 0%, #0A0A0A 100%);
+    border-radius: 16px;
+    padding: 60px;
+    margin-bottom: 32px;
+}
+
+.office-list {
+    display: flex;
+    justify-content: center;
+    gap: 48px;
+    flex-wrap: wrap;
+}
+
+.office {
+    text-align: center;
+}
+
+.office-city {
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.office-country {
+    font-size: 12px;
+    color: var(--text-gray);
+}
+
+/* Blog Grid */
+.blog-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.blog-card {
+    background: var(--card-bg);
+    border-radius: 20px;
+    overflow: hidden;
+    border: 1px solid var(--border);
+    transition: all 0.3s;
+}
+
+.blog-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--brand-blue);
+}
+
+.blog-content {
+    padding: 24px;
+}
+
+.blog-category {
+    font-size: 11px;
+    color: var(--brand-orange);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 12px;
+    display: inline-block;
+}
+
+.blog-title {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+/* CTA Section */
+.cta-section {
+    background: linear-gradient(135deg, var(--brand-blue) 0%, var(--brand-blue-dark) 100%);
+    border-radius: 40px;
+    padding: 80px 48px;
+    text-align: center;
+}
+
+/* Footer */
+footer {
+    background: #050505;
+    padding: 80px 0 40px;
+    border-top: 1px solid var(--border);
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 40px;
+}
+
+.footer-col p {
+    color: var(--text-gray);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.footer-col a {
+    display: block;
+    color: var(--text-gray);
+    text-decoration: none;
+    margin-bottom: 12px;
+    font-size: 13px;
+    transition: color 0.3s;
+}
+
+.footer-col a:hover {
+    color: var(--brand-orange);
+}
+
+.social-links {
+    display: flex;
+    gap: 16px;
+    margin-top: 20px;
+}
+
+.social-links a {
+    font-size: 20px;
+}
+
+.copyright {
+    text-align: center;
+    padding-top: 48px;
+    margin-top: 48px;
+    border-top: 1px solid var(--border);
+    font-size: 13px;
+    color: var(--text-gray);
+}
+
+/* Parent Badge */
+.parent-badge {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: var(--brand-blue);
+    color: white;
+    padding: 8px 16px;
+    border-radius: 40px;
+    font-size: 11px;
+    font-weight: 600;
+    z-index: 1000;
+    text-decoration: none;
+    opacity: 0.9;
+    transition: opacity 0.3s;
+}
+
+.parent-badge:hover {
+    opacity: 1;
+}
+
+/* Mobile */
+@media (max-width: 1200px) {
+    h1 { font-size: 56px; }
+    h2 { font-size: 40px; }
+}
+
+@media (max-width: 1024px) {
+    h1 { font-size: 48px; }
+    h2 { font-size: 36px; }
+    .grid-3, .grid-4, .blog-grid { grid-template-columns: repeat(2, 1fr); }
+    .footer-grid { grid-template-columns: repeat(3, 1fr); }
+    .metric { border-right: none; }
+}
+
+@media (max-width: 768px) {
+    h1 { font-size: 36px; }
+    h2 { font-size: 28px; }
+    .section { padding: 60px 0; }
+    .grid-2, .grid-3, .grid-4, .blog-grid { grid-template-columns: 1fr; }
+    .footer-grid { grid-template-columns: 1fr; }
+    .nav-links { display: none; }
+    .hero-stats { flex-direction: column; gap: 16px; }
+    .metrics-row { flex-direction: column; align-items: center; }
+    .case-metrics { flex-direction: column; gap: 16px; }
+    .cta-section { padding: 40px 24px; }
+    .map-placeholder { padding: 30px; }
+}
+</style>
+</head>
+<body>
+
+<!-- Parent Company Badge -->
+<a href="#" class="parent-badge" style="color: white;">🏢 Part of CodEdge Group</a>
+
+<!-- Header -->
+<header>
+    <div class="container header-container">
+        <a href="#" class="logo">CODEDGE<span>.</span><br><small>INFOTECH</small></a>
+        <div class="nav-links">
+            <a href="#home" class="active">Home</a>
+            <a href="#platform">Platform</a>
+            <a href="#solutions">Solutions</a>
+            <a href="#insights">Insights</a>
+            <a href="#contact">Contact</a>
+            <a href="#" class="btn-primary" style="padding: 8px 24px;">Request Demo</a>
+        </div>
+    </div>
+</header>
+
+<main>
+    <!-- Section 1: Hero -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-badge">ENTERPRISE AI INFRASTRUCTURE</div>
+            <h1>The AI Backbone for<br><span class="gradient-text">the World's Most Demanding</span><br>Enterprises</h1>
+            <p style="font-size: 18px; color: var(--text-gray); max-width: 600px; margin-bottom: 40px;">Production-ready ModelOps, Data Fabric, and Intelligent Automation. Deployed globally. Trusted relentlessly.</p>
+            <div style="display: flex; gap: 20px; flex-wrap: wrap;">
+                <a href="#platform" class="btn-primary">Explore the Platform →</a>
+                <a href="#contact" class="btn-secondary">Talk to an Engineer</a>
+            </div>
+            <div class="hero-stats">
+                <div class="hero-stat"><div class="number">1,247+</div><div class="label">Production Models</div></div>
+                <div class="hero-stat"><div class="number">99.999%</div><div class="label">Uptime SLA</div></div>
+                <div class="hero-stat"><div class="number">50+</div><div class="label">Enterprise Clients</div></div>
+                <div class="hero-stat"><div class="number">4</div><div class="label">Global Regions</div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: Trust Bar -->
+    <div class="trust-bar">
+        <div class="trust-track">
+            <span>TRUSTED BY GLOBAL LEADERS</span>
+            <span>✦</span>
+            <span>TOP FORTUNE 500 BANK</span>
+            <span>✦</span>
+            <span>LEADING HEALTHCARE PROVIDER</span>
+            <span>✦</span>
+            <span>GLOBAL RETAIL CHAIN</span>
+            <span>✦</span>
+            <span>MAJOR TELECOM OPERATOR</span>
+            <span>✦</span>
+            <span>INSURANCE GIANT</span>
+            <span>✦</span>
+            <span>TRUSTED BY GLOBAL LEADERS</span>
+            <span>✦</span>
+            <span>TOP FORTUNE 500 BANK</span>
+            <span>✦</span>
+            <span>LEADING HEALTHCARE PROVIDER</span>
+            <span>✦</span>
+            <span>GLOBAL RETAIL CHAIN</span>
+            <span>✦</span>
+            <span>MAJOR TELECOM OPERATOR</span>
+            <span>✦</span>
+            <span>INSURANCE GIANT</span>
+            <span>✦</span>
+        </div>
+    </div>
+
+    <!-- Section 3: Metrics -->
+    <section class="section">
+        <div class="container metrics-row">
+            <div class="metric" data-aos="fade-up"><div class="metric-number">$2.4B+</div><div class="metric-label">Client Value Unlocked</div></div>
+            <div class="metric" data-aos="fade-up" data-aos-delay="100"><div class="metric-number">500+</div><div class="metric-label">AI Models in Production</div></div>
+            <div class="metric" data-aos="fade-up" data-aos-delay="200"><div class="metric-number">&lt;10ms</div><div class="metric-label">Avg. Inference Latency</div></div>
+            <div class="metric" data-aos="fade-up" data-aos-delay="300"><div class="metric-number">99.999%</div><div class="metric-label">Uptime SLA</div></div>
+            <div class="metric" data-aos="fade-up" data-aos-delay="400"><div class="metric-number">24/7/365</div><div class="metric-label">Global Support</div></div>
+        </div>
+    </section>
+
+    <!-- Section 4: The Codedge Unified Platform -->
+    <section id="platform" class="section section-dark">
+        <div class="container">
+            <div class="section-header">
+                <h2>One Platform.<br><span class="gradient-orange">Infinite Scale.</span></h2>
+                <p>From raw data to deployed intelligence. A seamless, secure, sovereign ecosystem.</p>
+            </div>
+            <div class="ecosystem-map" data-aos="fade-up">
+                <div class="map-layer">
+                    <div class="layer-title">Layer 1: Infrastructure</div>
+                    <div class="layer-products">
+                        <span class="layer-product">AI Sandbox™</span>
+                        <span class="layer-product">ModelOps™</span>
+                        <span class="layer-product">DataCore™</span>
+                    </div>
+                </div>
+                <div class="map-layer">
+                    <div class="layer-title">Layer 2: Applications</div>
+                    <div class="layer-products">
+                        <span class="layer-product">Career Engine™</span>
+                        <span class="layer-product">InsightX™</span>
+                        <span class="layer-product">SmartAssist™</span>
+                    </div>
+                </div>
+                <div class="map-layer">
+                    <div class="layer-title">Layer 3: Automation & Security</div>
+                    <div class="layer-products">
+                        <span class="layer-product">AutoFlow™</span>
+                        <span class="layer-product">ProcessIQ™</span>
+                        <span class="layer-product">GuardianAI™</span>
+                    </div>
+                </div>
+                <div class="map-layer">
+                    <div class="layer-title">Layer 4: Security & Governance</div>
+                    <div class="layer-products">
+                        <span class="layer-product">Unified Policy</span>
+                        <span class="layer-product">Encryption at Rest</span>
+                        <span class="layer-product">Audit & Compliance</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 5: The "Why Codedge" -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Engineering Certainty in<br><span class="gradient-orange">an Uncertain World.</span></h2>
+                <p>Three pillars that define the Codedge difference.</p>
+            </div>
+            <div class="grid-3">
+                <div class="card" data-aos="fade-up"><div class="card-icon"><i class="fas fa-shield-alt"></i></div><span class="card-category">Pillar 1</span><h3>Sovereign AI</h3><p>Your data, your cloud, your rules. Deploy on-prem, hybrid, or any major cloud provider. Complete data residency and compliance.</p></div>
+                <div class="card" data-aos="fade-up" data-aos-delay="100"><div class="card-icon"><i class="fas fa-chart-line"></i></div><span class="card-category">Pillar 2</span><h3>Production Obsession</h3><p>We don't ship notebooks. We ship hardened, scalable, monitored systems. 99.999% uptime is our baseline, not our goal.</p></div>
+                <div class="card" data-aos="fade-up" data-aos-delay="200"><div class="card-icon"><i class="fas fa-headset"></i></div><span class="card-category">Pillar 3</span><h3>Global, Human Support</h3><p>Not a chatbot. A dedicated team of AI infrastructure engineers, available 24/7/365, with a 15-minute response SLA for critical issues.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 6: Solutions Matrix -->
+    <section id="solutions" class="section section-dark">
+        <div class="container">
+            <div class="section-header">
+                <h2>Solve Your Most<br><span class="gradient-orange">Complex Challenges.</span></h2>
+                <p>Pre-built, customizable solutions for enterprise-wide transformation.</p>
+            </div>
+            <div class="grid-3">
+                <div class="card" data-aos="fade-up"><div class="card-icon"><i class="fas fa-microchip"></i></div><h3>For CTOs</h3><p>Modernize your ML stack with ModelOps. Reduce deployment time from weeks to hours.</p></div>
+                <div class="card" data-aos="fade-up" data-aos-delay="100"><div class="card-icon"><i class="fas fa-flask"></i></div><h3>For Data Scientists</h3><p>Self-service AI Sandbox with on-demand GPUs. Experiment without infrastructure delays.</p></div>
+                <div class="card" data-aos="fade-up" data-aos-delay="200"><div class="card-icon"><i class="fas fa-lock"></i></div><h3>For CISOs</h3><p>Governed, secure, auditable AI. Full compliance with GDPR, HIPAA, SOC2.</p></div>
+                <div class="card" data-aos="fade-up" data-aos-delay="300"><div class="card-icon"><i class="fas fa-chart-pie"></i></div><h3>For CFOs</h3><p>Reduce cloud compute costs by up to 40% with intelligent workload optimization.</p></div>
+                <div class="card" data-aos="fade-up" data-aos-delay="400"><div class="card-icon"><i class="fas fa-rocket"></i></div><h3>For Product Leaders</h3><p>Embed AI features in weeks, not months. Accelerate your product roadmap.</p></div>
+                <div class="card" data-aos="fade-up" data-aos-delay="500"><div class="card-icon"><i class="fas fa-users"></i></div><h3>For HR Leaders</h3><p>AI-powered talent intelligence with Career Engine™. Find and retain top talent.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 7: Case Study -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Real Results.<br><span class="gradient-orange">Monumental Impact.</span></h2>
+                <p>How we transformed AI operations for a global financial leader.</p>
+            </div>
+            <div class="case-study" data-aos="fade-up">
+                <div style="margin-bottom: 24px;"><span class="card-category" style="background: rgba(252,107,8,0.1); padding: 4px 12px;">CLIENT STORY</span></div>
+                <h3 style="font-size: 28px;">One of India's Largest Private Banks</h3>
+                <p style="color: var(--text-gray); margin-bottom: 24px;">A leading financial institution with over 50 million customers and $100B+ in assets.</p>
+                <div class="case-metrics">
+                    <div class="case-metric"><div class="number">40%</div><div class="metric-label">Reduction in False Positives</div></div>
+                    <div class="case-metric"><div class="number">60%</div><div class="metric-label">Faster Model Retraining</div></div>
+                    <div class="case-metric"><div class="number">$12M</div><div class="metric-label">Annual Savings</div></div>
+                </div>
+                <p style="color: var(--text-gray); margin-bottom: 24px;">Deployed Codedge ModelOps™ and DataCore™ to modernize fraud detection systems. Reduced false positives dramatically while improving detection accuracy. Models now retrain in hours instead of days.</p>
+                <a href="#" class="btn-outline">Read the Full Case Study →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 8: Testimonials -->
+    <section class="section section-dark">
+        <div class="container">
+            <div class="section-header">
+                <h2>Trusted by<br><span class="gradient-orange">Industry Leaders</span></h2>
+                <p>What our enterprise clients say about Codedge Infotech.</p>
+            </div>
+            <div class="grid-2">
+                <div class="testimonial-card" data-aos="fade-up"><div class="testimonial-text">"Codedge Infotech's ModelOps platform reduced our ML deployment time from weeks to hours. Their infrastructure is rock-solid and their support team is exceptional."</div><div class="testimonial-author"><div class="author-avatar">RK</div><div><div class="author-name">Rahul Khanna</div><div class="author-title">CTO, Leading Fintech</div></div></div></div>
+                <div class="testimonial-card" data-aos="fade-up" data-aos-delay="100"><div class="testimonial-text">"The AI Sandbox environment transformed how our data science team experiments. We've seen 3x faster iteration cycles since implementation."</div><div class="testimonial-author"><div class="author-avatar">PS</div><div><div class="author-name">Priya Sharma</div><div class="author-title">Head of AI, Enterprise Retail</div></div></div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 9: Partners Ecosystem -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Integrated with<br><span class="gradient-orange">the Best.</span></h2>
+                <p>Seamless integration with your existing technology stack.</p>
+            </div>
+            <div class="partners-grid">
+                <span class="partner-logo">AWS</span>
+                <span class="partner-logo">AZURE</span>
+                <span class="partner-logo">GCP</span>
+                <span class="partner-logo">DATABRICKS</span>
+                <span class="partner-logo">SNOWFLAKE</span>
+                <span class="partner-logo">DELLOITTE</span>
+                <span class="partner-logo">PwC</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 10: Global Footprint -->
+    <section class="section section-dark">
+        <div class="container">
+            <div class="section-header">
+                <h2>Global Reach.<br><span class="gradient-orange">Local Expertise.</span></h2>
+                <p>Supporting enterprises wherever they operate.</p>
+            </div>
+            <div class="global-map" data-aos="fade-up">
+                <div class="map-placeholder">
+                    <i class="fas fa-globe-asia" style="font-size: 64px; color: var(--brand-blue-light); opacity: 0.5;"></i>
+                    <p style="margin-top: 20px; color: var(--text-gray);">Global deployment regions across 4 continents</p>
+                </div>
+                <div class="office-list">
+                    <div class="office"><div class="office-city">Pune</div><div class="office-country">India (HQ)</div></div>
+                    <div class="office"><div class="office-city">Singapore</div><div class="office-country">APAC Hub</div></div>
+                    <div class="office"><div class="office-city">London</div><div class="office-country">EMEA Hub</div></div>
+                    <div class="office"><div class="office-city">New York</div><div class="office-country">Americas Hub</div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 11: Intelligence Hub -->
+    <section id="insights" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Insights from<br><span class="gradient-orange">the Edge.</span></h2>
+                <p>Research, perspectives, and guidance from our AI infrastructure experts.</p>
+            </div>
+            <div class="blog-grid">
+                <div class="blog-card" data-aos="fade-up"><div class="blog-content"><span class="blog-category">WHITE PAPER</span><div class="blog-title">The State of ModelOps 2026</div><p style="color: var(--text-gray); font-size: 14px;">Emerging trends in production ML and MLOps maturity.</p><a href="#" style="color: var(--brand-orange); text-decoration: none; margin-top: 16px; display: inline-block;">Download →</a></div></div>
+                <div class="blog-card" data-aos="fade-up" data-aos-delay="100"><div class="blog-content"><span class="blog-category">WEBINAR</span><div class="blog-title">Building Sovereign AI</div><p style="color: var(--text-gray); font-size: 14px;">Navigating data residency and compliance in a regulated world.</p><a href="#" style="color: var(--brand-orange); text-decoration: none; margin-top: 16px; display: inline-block;">Watch →</a></div></div>
+                <div class="blog-card" data-aos="fade-up" data-aos-delay="200"><div class="blog-content"><span class="blog-category">CASE STUDY</span><div class="blog-title">99.999% Uptime for a Global Bank</div><p style="color: var(--text-gray); font-size: 14px;">How we achieved five-nines reliability at scale.</p><a href="#" style="color: var(--brand-orange); text-decoration: none; margin-top: 16px; display: inline-block;">Read →</a></div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 12: CTA -->
+    <section id="contact" class="section">
+        <div class="container">
+            <div class="cta-section" data-aos="zoom-in">
+                <h2 style="color: white;">Ready to Build Your<br>AI Future?</h2>
+                <p style="color: var(--text-light); margin-bottom: 32px;">Let's discuss your most ambitious infrastructure goals.</p>
+                <div style="display: flex; gap: 20px; justify-content: center; flex-wrap: wrap;">
+                    <a href="#" class="btn-primary" style="background: white; color: var(--brand-blue);">Request a Private Demo →</a>
+                    <a href="#" class="btn-secondary" style="border-color: white; color: white;">Talk to an Engineer</a>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<!-- Footer -->
+<footer>
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-col"><h4>CODEDGE INFOTECH</h4><p>Building AI systems that scale for enterprises worldwide. Part of CodEdge Group.</p><div class="social-links"><a href="#"><i class="fab fa-linkedin"></i></a><a href="#"><i class="fab fa-twitter"></i></a><a href="#"><i class="fab fa-github"></i></a></div></div>
+            <div class="footer-col"><h4>Products</h4><a href="#">AI Sandbox™</a><a href="#">ModelOps™</a><a href="#">DataCore™</a><a href="#">Career Engine™</a><a href="#">InsightX™</a><a href="#">GuardianAI™</a></div>
+            <div class="footer-col"><h4>Solutions</h4><a href="#">For CTOs</a><a href="#">For Data Scientists</a><a href="#">For CISOs</a><a href="#">For CFOs</a><a href="#">For Product Leaders</a></div>
+            <div class="footer-col"><h4>Resources</h4><a href="#">Case Studies</a><a href="#">White Papers</a><a href="#">Documentation</a><a href="#">API Reference</a><a href="#">Status</a></div>
+            <div class="footer-col"><h4>Company</h4><a href="#">About Us</a><a href="#">Careers</a><a href="#">CodEdge Academy</a><a href="#">Press</a><a href="#">Contact</a></div>
+        </div>
+        <div class="copyright">© 2026 Codedge Infotech Pvt Ltd. All rights reserved. Empowering enterprises with AI infrastructure. <a href="#" style="color: var(--text-gray); text-decoration: none;">Privacy</a> | <a href="#" style="color: var(--text-gray); text-decoration: none;">Terms</a> | <a href="#" style="color: var(--text-gray); text-decoration: none;">Security</a></div>
+    </div>
+</footer>
+
+<!-- Scripts -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+    AOS.init({ duration: 800, once: true, offset: 100 });
+    
+    // Smooth scrolling for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+            e.preventDefault();
+            const target = document.querySelector(this.getAttribute('href'));
+            if (target) {
+                target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+        });
+    });
+</script>
+</body>
+</html>
